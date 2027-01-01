@@ -39,3 +39,23 @@ a {
 html {
   scroll-behavior: smooth;
 }
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+#root {
+  max-width: none;
+}
+
+* {
+  box-sizing: border-box;
+}
