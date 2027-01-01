@@ -1,0 +1,165 @@
+
+.pricing-page {
+  background: #f8fbfe;
+  min-height: 100vh;
+}
+
+.pricing-hero {
+  padding: 90px 7%;
+  text-align: center;
+  background: linear-gradient(135deg, #eaf6ff, #fff);
+}
+
+.pricing-hero > span {
+  color: #45a9e8;
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.pricing-hero h1 {
+  margin-top: 20px;
+  color: #123b61;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.2;
+}
+
+.pricing-hero h1 b {
+  color: #45a9e8;
+}
+
+.pricing-hero p {
+  margin-top: 18px;
+  color: #748596;
+}
+
+.pricing-content {
+  padding: 75px 8% 100px;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  align-items: stretch;
+}
+
+.price-card {
+  position: relative;
+  padding: 35px 28px;
+  background: white;
+  border: 1px solid #e6eef5;
+  border-radius: 22px;
+  box-shadow: 0 12px 35px rgba(18, 59, 97, 0.05);
+  transition: box-shadow 0.3s;
+}
+
+.price-card:hover {
+  box-shadow: 0 20px 45px rgba(18, 59, 97, 0.12);
+}
+
+.popular-plan {
+  border: 2px solid #45a9e8;
+}
+
+.popular-label {
+  display: inline-block;
+  padding: 8px 13px;
+  border-radius: 20px;
+  background: #e8f5fc;
+  color: #258bc9;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.price-card h2 {
+  color: #123b61;
+  font-size: 22px;
+}
+
+.plan-description {
+  margin-top: 10px;
+  color: #8291a0;
+  font-size: 13px;
+}
+
+.plan-price {
+  margin-top: 30px;
+  color: #123b61;
+  font-size: 38px;
+  font-weight: 800;
+}
+
+.plan-price span {
+  color: #8291a0;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.plan-divider {
+  height: 1px;
+  background: #edf2f6;
+  margin: 25px 0;
+}
+
+.plan-features {
+  display: grid;
+  gap: 18px;
+}
+
+.plan-features div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #64798c;
+  font-size: 13px;
+}
+
+.plan-features svg {
+  color: #45a9e8;
+  flex-shrink: 0;
+}
+
+.plan-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 35px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #123b61;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.plan-button:hover {
+  background: #45a9e8;
+}
+
+.pricing-disclaimer {
+  text-align: center;
+  margin-top: 30px;
+  color: #8291a0;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    margin: auto;
+  }
+}
+
+@media (max-width: 550px) {
+  .pricing-content {
+    padding: 55px 6%;
+  }
+}
