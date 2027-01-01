@@ -1,7 +1,13 @@
 
+/* =====================================
+   SNOW LAUNDRY - NAVBAR
+===================================== */
+
 .navbar {
   width: 100%;
+  max-width: none;
   min-height: 86px;
+  margin: 0;
   padding: 0 7%;
   display: flex;
   align-items: center;
@@ -10,6 +16,7 @@
   border-bottom: 1px solid #edf2f7;
   position: sticky;
   top: 0;
+  left: 0;
   z-index: 1000;
 }
 
@@ -18,6 +25,7 @@
   align-items: center;
   gap: 11px;
   color: #123B61;
+  flex-shrink: 0;
 }
 
 .brand-icon {
@@ -103,6 +111,8 @@
   display: none;
 }
 
+/* TABLET */
+
 @media (max-width: 950px) {
   .navbar {
     min-height: 76px;
@@ -128,6 +138,7 @@
     top: 76px;
     left: 0;
     right: 0;
+    width: 100%;
     background: white;
     padding: 22px 6%;
     flex-direction: column;
@@ -155,5 +166,23 @@
   .mobile-login {
     color: #123B61 !important;
     padding: 10px 0;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+  .navbar {
+    min-height: 70px;
+    padding: 0 5%;
+  }
+
+  .brand-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .brand-name span {
+    font-size: 19px;
   }
 }

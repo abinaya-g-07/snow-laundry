@@ -1,6 +1,13 @@
 
+/* ========================================
+   SNOW LAUNDRY - HOME HERO
+======================================== */
+
 .hero {
+  width: 100%;
+  max-width: none;
   min-height: 690px;
+  margin: 0;
   padding: 85px 8%;
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
@@ -13,6 +20,7 @@
 .hero-content {
   position: relative;
   z-index: 2;
+  width: 100%;
 }
 
 .hero-tag {
@@ -120,8 +128,11 @@
   color: #45a9e8;
 }
 
+/* Hero Image */
+
 .hero-visual {
   position: relative;
+  width: 100%;
   padding: 25px;
 }
 
@@ -140,6 +151,8 @@
   height: 100%;
   object-fit: cover;
 }
+
+/* Floating Card */
 
 .floating-card {
   position: absolute;
@@ -170,6 +183,8 @@
   font-size: 11px;
 }
 
+/* Decorative Circle */
+
 .hero-circle {
   position: absolute;
   width: 180px;
@@ -181,10 +196,15 @@
   z-index: 0;
 }
 
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
 @media (max-width: 900px) {
   .hero {
     grid-template-columns: 1fr;
     padding: 65px 6%;
+    gap: 35px;
   }
 
   .hero-visual {
@@ -192,18 +212,64 @@
     width: 100%;
     margin: auto;
   }
+
+  .hero-image {
+    height: 420px;
+  }
 }
 
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
 @media (max-width: 500px) {
+  .hero {
+    padding: 45px 5%;
+    min-height: auto;
+    gap: 25px;
+  }
+
   .hero h1 {
+    font-size: 42px;
     letter-spacing: -1.5px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    gap: 10px;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    padding: 13px 16px;
+    font-size: 12px;
+  }
+
+  .hero-visual {
+    padding: 15px;
   }
 
   .hero-image {
     height: 340px;
+    border-radius: 24px;
   }
 
   .hero-benefits {
     gap: 14px;
+    margin-top: 30px;
+  }
+
+  .floating-card {
+    bottom: 45px;
+    left: -5px;
+    padding: 12px 15px;
+  }
+
+  .hero-circle {
+    width: 120px;
+    height: 120px;
   }
 }
