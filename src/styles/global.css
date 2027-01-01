@@ -79,3 +79,33 @@ img {
   max-width: 100%;
   display: block;
 }
+/* FULL WIDTH GAP FIX */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  border: none !important;
+}
+
+main,
+section,
+.navbar,
+footer {
+  max-width: none;
+}
